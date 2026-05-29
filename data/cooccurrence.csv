@@ -1,0 +1,28 @@
+Term,TotalMentions,MinisterMentions,TopCoPairs
+national security,19,5,"intelligence (8), mi5 (5), hong kong (4), technology (4), sanctions (3), supply chain (3), engagement (3), investment (3), espionage (3), embassy (2)"
+investment,19,6,"technology (5), supply chain (4), national security (3), human rights (2), sanctions (2), solar (2), hong kong (2), espionage (2), intelligence (2), mi5 (2)"
+intelligence,12,3,"national security (8), mi5 (5), espionage (3), technology (3), hong kong (3), investment (2)"
+technology,11,2,"investment (5), national security (4), hong kong (3), sanctions (3), espionage (3), intelligence (3), mi5 (3), human rights (2), solar (2)"
+supply chain,10,3,"investment (4), national security (3)"
+sanctions,8,1,"national security (3), uyghur (3), technology (3), human rights (2), xinjiang (2), espionage (2), embassy (2), reset (2), investment (2)"
+embassy,6,2,"xinjiang (2), espionage (2), uyghur (2), sanctions (2), reset (2), national security (2)"
+mi5,6,0,"national security (5), intelligence (5), espionage (3), technology (3), hong kong (2), investment (2)"
+hong kong,5,1,"national security (4), technology (3), intelligence (3), espionage (2), mi5 (2), investment (2)"
+human rights,5,2,"tibet (2), genocide (2), sanctions (2), technology (2), investment (2)"
+solar,5,1,"technology (2), investment (2)"
+espionage,5,0,"national security (3), intelligence (3), mi5 (3), technology (3), xinjiang (2), embassy (2), uyghur (2), sanctions (2), reset (2), hong kong (2), investment (2)"
+reset,5,2,"xinjiang (2), espionage (2), embassy (2), uyghur (2), sanctions (2)"
+genocide,4,1,human rights (2)
+uyghur,3,0,"sanctions (3), xinjiang (2), espionage (2), embassy (2), reset (2)"
+xinjiang,3,1,"espionage (2), embassy (2), uyghur (2), sanctions (2), reset (2)"
+engagement,3,1,national security (3)
+beijing,3,2,
+wind farm,3,2,
+tibet,2,1,human rights (2)
+spy,2,1,
+taiwan,1,0,
+ccp,1,0,
+critical infrastructure,1,0,
+state visit,1,0,
+forced labour,1,1,
+starmer,1,1,
